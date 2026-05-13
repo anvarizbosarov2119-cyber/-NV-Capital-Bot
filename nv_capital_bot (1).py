@@ -18,9 +18,9 @@ from telegram.constants import ParseMode
 # ============================================================
 #  SOZLAMALAR — shu yerga o'z ma'lumotlaringizni kiriting
 # ============================================================
-TELEGRAM_BOT_TOKEN = "YOUR_BOT_TOKEN"       # @BotFather dan olinadi
+TELEGRAM_BOT_TOKEN = "8954815270:AAGeSJWcWzjC9hmIaqAe-vdkpt9NKgjGXqY"       # @BotFather dan olinadi
 TELEGRAM_CHANNEL_ID = "@nvcapital_fx"       # Kanal username
-ANTHROPIC_API_KEY = "YOUR_ANTHROPIC_KEY"    # api.anthropic.com dan olinadi
+ANTHROPIC_API_KEY = "gen-lang-client-0815568298"    # api.anthropic.com dan olinadi
 SIGNAL_INTERVAL_HOURS = 1                   # Har necha soatda signal
 # ============================================================
 
